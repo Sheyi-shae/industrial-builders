@@ -2,7 +2,7 @@
 export const siteConfig = {
   name: "Industrial Builders Inc.",
   shortName: "Industrial Builders",
-  url: "https://industrialbuilders.com",
+  url: "https://industrialbuildersinc.com",
   description:
     "Industrial Builders Inc. provides construction services with a focus on quality workmanship, dependable service and attention to detail.",
   email: "onkengsawdy174@hotmail.com",
